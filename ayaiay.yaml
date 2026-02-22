@@ -1,0 +1,40 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: consistency-validator
+  version: 1.0.0
+  display_name: Consistency Validator — Cross-Dimension Validierung
+  description: >-
+    Prueft die Konsistenz geplanter Datenbank-Aenderungen ueber alle Finanzdimensionen hinweg. Erkennt Widersprueche zwischen Budget, Sparzielen, Schulden, Risikoprofil und Lebensplan.
+  repository: https://github.com/philippfrenzel/consistency-validator
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+    - validation
+    - consistency
+    - cross-dimension
+    - financial-rules
+    - pipeline
+
+spec:
+  skills:
+    - name: consistency-validator
+      display_name: Consistency Validator — Cross-Dimension Validierung
+      description: >-
+        4-Schritt-Workflow: Daten zusammenfuehren, Validierungsregeln anwenden, Befunde klassifizieren (Warning/Blocking), ValidationReport erstellen.
+      path: ./skills/SKILL.md
+      tags:
+        - validierung
+        - konsistenz
+        - pipeline
+
+  instructions:
+    - name: cross-dimension-rules
+      display_name: Cross-Dimension Validierungsregeln
+      description: >-
+        Budget-, Sparziel-, Schulden-, Risikoprofil-, Lebensplan- und Versicherungs-Validierungsregeln mit Schwellenwerten.
+      path: ./references/cross-dimension-rules.md
+      tags:
+        - regeln
+        - referenz
